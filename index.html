@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BagyBliss | Every Bag Carries Your Brand</title>
+<meta name="description" content="Premium custom bag manufacturing for businesses, built for impact and excellence. Gujarat, India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root{
+    --cream:#FAF8F2;
+    --cream-2:#F1ECDC;
+    --white:#FFFFFF;
+    --ink:#222222;
+    --green-950:#0E3B2E;
+    --green-900:#134A39;
+    --green-800:#1B5A45;
+    --gold-600:#C79A3B;
+    --gold-500:#C79A3B;
+    --gold-400:#D9B764;
+    --gold-100:#F3E8CB;
+    --line:#E7E0CE;
+    --muted:#5A5A5A;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;font-family:'Manrope',sans-serif;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased;}
+  h1,h2,h3,.display{font-family:'Fraunces',serif;color:var(--green-950);letter-spacing:-.01em;}
+  .cap{font-family:'Manrope',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.02em;color:var(--green-950);}
+  .eyebrow{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.7rem;color:var(--gold-600);}
+  .wrap{max-width:420px;margin:0 auto;}
+  .container{max-width:1180px;margin:0 auto;padding:0 24px;}
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;}
+  p{margin:0;}
+
+  /* ===== HEADER ===== */
+  header{position:sticky;top:0;z-index:100;background:rgba(250,248,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+  .nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;}
+  .logo{display:flex;align-items:center;gap:9px;font-family:'Fraunces',serif;font-weight:700;font-size:1.15rem;color:var(--green-950);}
+  .logo sup{font-size:.5rem;letter-spacing:0;}
+  .badge{width:30px;height:30px;flex-shrink:0;}
+  .menu-btn{width:38px;height:38px;border-radius:9px;background:var(--green-950);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;cursor:pointer;border:none;}
+  .menu-btn span{width:16px;height:1.6px;background:var(--gold-400);display:block;}
+
+  /* ===== NAV DRAWER (mobile menu slider) ===== */
+  #navBackdrop{position:fixed;inset:0;background:rgba(14,20,17,.4);z-index:390;opacity:0;pointer-events:none;transition:opacity .3s;}
+  #navBackdrop.show{opacity:1;pointer-events:auto;}
+  #navDrawer{position:fixed;top:0;right:0;height:100vh;width:340px;max-width:88vw;background:var(--white);z-index:400;
+    box-shadow:-24px 0 60px -20px rgba(0,0,0,.4);transform:translateX(105%);transition:transform .35s cubic-bezier(.4,0,.2,1);
+    padding:36px 26px 24px;overflow-y:auto;}
+  #navDrawer.open{transform:translateX(0);}
+  #navDrawerClose{position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--cream);color:var(--ink);cursor:pointer;font-size:.85rem;}
+  .nav-brand{font-family:'Fraunces',serif;font-weight:700;font-size:1.5rem;color:var(--green-950);letter-spacing:.02em;}
+  .nav-tagline{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:4px 0 26px;}
+  .nav-list{display:flex;flex-direction:column;}
+  .nav-item{display:flex;align-items:center;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line);font-weight:700;font-size:.98rem;color:var(--green-950);}
+  .nav-item .ic{width:32px;height:32px;border-radius:9px;background:var(--gold-100);color:var(--gold-600);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;}
+  .nav-care-note{font-size:.76rem;color:var(--muted);text-align:center;line-height:1.6;margin:26px 0 16px;}
+  .nav-care-title{font-family:'Fraunces',serif;font-weight:700;font-size:1rem;color:var(--green-950);display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:2px solid var(--green-950);margin-bottom:14px;}
+  .nav-contact-row{display:flex;align-items:center;gap:10px;font-size:.85rem;color:var(--ink);margin-bottom:12px;}
+  .nav-contact-row i{color:var(--green-800);width:16px;text-align:center;}
+  .nav-follow-title{font-family:'Fraunces',serif;font-weight:700;text-align:center;margin:24px 0 12px;color:var(--green-950);}
+  .nav-socials{justify-content:center;}
+  .nav-socials a{color:#fff;border:none;}
+  .nav-socials a[data-social="instagram"]{background:#222;}
+  .nav-socials a[data-social="whatsapp"]{background:#25D366;}
+  .nav-socials a[data-social="facebook"]{background:#3B5998;}
+  .nav-copyright{text-align:center;font-size:.68rem;color:var(--muted);margin-top:24px;}
+
+  /* ===== HERO ===== */
+  .hero{background:linear-gradient(180deg,var(--cream-2),var(--cream) 60%);padding:34px 20px 30px;}
+  .hero .eyebrow{display:block;margin-bottom:10px;}
+  .hero h1{font-size:2.5rem;line-height:1.06;font-weight:600;margin:0 0 14px;}
+  .hero h1 .dot{color:var(--gold-500);}
+  .hero p.sub{color:var(--muted);font-size:.98rem;line-height:1.6;max-width:340px;margin-bottom:22px;}
+  .bag-scene{position:relative;border-radius:20px;overflow:hidden;background:linear-gradient(160deg,#EDE3CB,#E3D6B4);aspect-ratio:4/3.1;margin-bottom:22px;}
+  .bag-scene svg{position:absolute;inset:0;width:100%;height:100%;}
+  .hero-ctas{display:flex;flex-direction:column;gap:12px;}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 22px;border-radius:11px;font-weight:700;font-size:.92rem;cursor:pointer;border:none;width:100%;transition:transform .2s,box-shadow .2s;}
+  .btn-dark{background:var(--green-950);color:var(--cream);transition:background .25s,transform .2s,box-shadow .2s;}
+  .btn-dark:hover{background:var(--gold-600);color:var(--green-950);transform:translateY(-2px);box-shadow:0 14px 26px -12px rgba(199,154,59,.5);}
+  .btn-line{background:var(--white);color:var(--green-950);border:1.4px solid var(--line);transition:border-color .2s,background .2s,color .2s;}
+  .btn-line:hover{border-color:var(--gold-600);background:var(--gold-100);color:var(--green-950);}
+
+  /* trusted by */
+  .trust{padding:30px 20px 8px;text-align:center;}
+  .trust .cap{font-size:.68rem;letter-spacing:.14em;color:#8A8264;margin-bottom:18px;}
+  .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 10px;align-items:center;}
+  .trust-grid span{font-family:'Fraunces',serif;font-weight:700;color:var(--green-900);opacity:.6;font-size:1.05rem;}
+
+  .marquee{overflow:hidden;position:relative;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);}
+  .marquee-track{display:flex;align-items:center;gap:46px;width:max-content;animation:marquee-scroll 22s linear infinite;}
+  .marquee:hover .marquee-track{animation-play-state:paused;}
+  .marquee-item{flex-shrink:0;display:flex;align-items:center;justify-content:center;height:40px;}
+  .marquee-logo{height:100%;max-height:40px;width:auto;object-fit:contain;filter:grayscale(100%);opacity:.65;}
+  .marquee-text{font-family:'Fraunces',serif;font-weight:700;color:var(--green-900);opacity:.55;font-size:1.05rem;white-space:nowrap;}
+  .marquee-badge{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:.82rem;font-weight:700;color:var(--green-900);background:var(--white);border:1px solid var(--line);border-radius:999px;padding:8px 16px;}
+  .marquee-badge i{color:var(--gold-600);}
+  @keyframes marquee-scroll{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+
+  .review-slider{overflow:hidden;border-radius:20px;}
+  .review-track{display:flex;transition:transform .45s cubic-bezier(.4,0,.2,1);}
+  .review-slide{min-width:100%;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:30px 26px;box-sizing:border-box;}
+  .stars{color:var(--gold-500);font-size:.95rem;letter-spacing:3px;margin-bottom:16px;}
+  .review-quote{font-family:'Fraunces',serif;font-style:italic;font-size:1.08rem;line-height:1.55;color:var(--green-950);margin-bottom:22px;}
+  .review-who{display:flex;align-items:center;gap:12px;}
+  .review-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--gold-400),var(--gold-600));flex-shrink:0;}
+  .review-who h4{font-size:.9rem;font-weight:700;margin:0;}
+  .review-who p{font-size:.76rem;color:var(--muted);margin:2px 0 0;}
+
+  /* ===== DARK STAT SECTION ===== */
+  .stat-section{background:linear-gradient(180deg,var(--green-950),var(--green-900));color:var(--cream);padding:44px 20px;margin-top:14px;border-radius:26px 26px 0 0;}
+  .stat-section .eyebrow{color:var(--gold-400);}
+  .big-num{font-family:'Fraunces',serif;font-size:3.1rem;font-weight:600;color:var(--white);margin:8px 0 2px;}
+  .stat-section .cap2{font-size:1rem;font-weight:700;color:#DDEAE2;margin-bottom:16px;}
+  .stat-section p.desc{color:#A9C1B4;font-size:.9rem;line-height:1.6;max-width:320px;margin-bottom:24px;}
+  .stat-section hr{border:none;border-top:1px solid rgba(220,187,95,.35);margin:0 0 24px;}
+  .stat-rows{display:flex;flex-direction:column;gap:20px;}
+  .stat-row{display:flex;align-items:center;gap:14px;}
+  .stat-row .ic{width:42px;height:42px;border-radius:11px;background:rgba(220,187,95,.14);display:flex;align-items:center;justify-content:center;color:var(--gold-400);font-size:1.15rem;flex-shrink:0;}
+  .stat-row strong{display:block;font-family:'Fraunces',serif;font-size:1.15rem;color:var(--white);}
+  .stat-row span{font-size:.78rem;color:#A9C1B4;}
+  .foot-note{font-size:.68rem;color:#7C9587;margin-top:22px;}
+
+  /* ===== GENERIC SECTION ===== */
+  section{padding:48px 20px;}
+  .sec-head{margin-bottom:26px;}
+  .sec-head h2{font-size:1.5rem;font-weight:600;margin:8px 0 8px;line-height:1.2;}
+  .sec-head.upper h2{font-family:'Manrope',sans-serif;text-transform:uppercase;font-weight:800;letter-spacing:.01em;font-size:1.35rem;color:var(--green-950);}
+  .sec-head .rule{width:36px;height:3px;background:var(--gold-500);border-radius:2px;margin-top:10px;}
+  .sec-head p.sub2{color:var(--muted);font-size:.9rem;line-height:1.55;margin-top:10px;max-width:320px;}
+
+  /* industries grid */
+  .ind-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .ind-item{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px 8px;text-align:center;}
+  .ind-item .ic{width:38px;height:38px;margin:0 auto 10px;color:var(--green-800);}
+  .ind-item p{font-size:.76rem;font-weight:700;color:var(--green-950);line-height:1.25;}
+
+  /* premium range list cards */
+  .range-list{display:flex;flex-direction:column;gap:14px;}
+  .range-card{display:flex;align-items:center;gap:14px;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:12px;}
+  .range-thumb{position:relative;overflow:hidden;width:66px;height:66px;border-radius:12px;background:linear-gradient(150deg,#EFE6D2,#E4D6B4);display:flex;align-items:center;justify-content:center;color:var(--green-800);font-size:1.5rem;flex-shrink:0;}
+  .range-card h4{font-size:.92rem;font-weight:700;flex:1;color:var(--green-950);}
+  .range-arrow{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--gold-500);color:var(--gold-600);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+
+  /* manufacturing */
+  .mfg-media{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/11;margin-bottom:22px;background:linear-gradient(160deg,var(--green-900),var(--green-950));}
+  .mfg-media svg{position:absolute;inset:0;width:100%;height:100%;opacity:.85;}
+  .play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;color:var(--green-950);font-size:1.2rem;}
+  .icon-grid-2{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .igc{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:16px 8px;text-align:center;}
+  .igc .ic{width:30px;height:30px;margin:0 auto 8px;color:var(--green-800);}
+  .igc p{font-size:.72rem;font-weight:700;color:var(--green-950);line-height:1.25;}
+
+  /* checklist dark */
+  .checklist-section{background:linear-gradient(180deg,var(--green-950),var(--green-900));color:var(--cream);border-radius:26px;margin:0 20px;padding:40px 24px;}
+  .checklist-section .sec-head.upper h2{color:var(--white);}
+  .checklist{display:flex;flex-direction:column;gap:14px;margin-top:22px;}
+  .check-item{display:flex;align-items:center;gap:12px;font-size:.9rem;font-weight:600;color:#EAF1EC;}
+  .check-item .tick{width:24px;height:24px;border-radius:50%;background:rgba(220,187,95,.16);color:var(--gold-400);display:flex;align-items:center;justify-content:center;font-size:.75rem;flex-shrink:0;}
+
+  /* global presence map */
+  .map-card{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/12;background:var(--cream-2);border:2px solid var(--gold-400);box-shadow:0 20px 50px -24px rgba(14,59,46,.4), inset 0 0 0 6px var(--white);margin:20px 0;}
+  .map-card img.real-img{filter:sepia(35%) saturate(140%) hue-rotate(70deg) brightness(1.05) contrast(1.05);}
+  .map-card svg{width:100%;height:100%;}
+
+  /* process flow */
+  .flow-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 10px;margin-top:26px;position:relative;}
+  .flow-step{text-align:center;}
+  .flow-step .circ{width:52px;height:52px;border-radius:50%;background:var(--white);border:1.5px dashed var(--gold-500);display:flex;align-items:center;justify-content:center;margin:0 auto 8px;color:var(--green-800);}
+  .flow-step p{font-size:.78rem;font-weight:700;color:var(--green-950);}
+  .flow-single{display:flex;justify-content:center;margin-top:22px;}
+
+  /* client story */
+  .story-card{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/13;background:linear-gradient(150deg,var(--green-800),var(--green-950));margin-top:20px;}
+  .story-card svg{position:absolute;inset:0;width:100%;height:100%;opacity:.9;}
+  .story-overlay{position:absolute;left:0;right:0;bottom:0;padding:22px;background:linear-gradient(0deg,rgba(13,27,21,.9),transparent 75%);}
+  .story-overlay .tag{display:inline-block;background:var(--gold-500);color:var(--green-950);font-size:.62rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding:4px 10px;border-radius:999px;margin-bottom:10px;}
+  .story-overlay h4{color:var(--white);font-family:'Fraunces',serif;font-size:1.15rem;margin:0 0 6px;font-weight:600;}
+  .story-overlay p{color:#D8E5DC;font-size:.8rem;margin-bottom:10px;}
+  .story-overlay .link{color:var(--gold-400);font-weight:700;font-size:.8rem;}
+  .dots{display:flex;gap:6px;justify-content:center;margin-top:14px;}
+  .dots span{width:6px;height:6px;border-radius:50%;background:var(--line);}
+  .dots span.on{background:var(--gold-500);width:18px;border-radius:4px;}
+
+  /* government building */
+  .gov-media{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/11;margin:18px 0 22px;background:linear-gradient(180deg,#CFE0EE,#E9DBB8);}
+  .gov-media svg{position:absolute;inset:0;width:100%;height:100%;}
+  .gov-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .gov-grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px;}
+
+  /* faq */
+  .faq-item{border-bottom:1px solid var(--line);padding:16px 0;cursor:pointer;}
+  .faq-q{display:flex;justify-content:space-between;align-items:center;gap:14px;font-weight:700;font-size:.88rem;color:var(--green-950);}
+  .faq-q .plus{color:var(--gold-600);font-size:1.2rem;flex-shrink:0;transition:transform .25s;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.85rem;color:var(--muted);line-height:1.6;}
+  .faq-item.open .faq-a{max-height:160px;padding-top:10px;}
+
+  /* CTA box */
+  .cta-box{background:var(--cream-2);border:1px solid var(--gold-400);border-radius:20px;padding:30px 24px;text-align:left;margin:0 20px 10px;}
+  .cta-box h3{font-size:1.4rem;font-weight:600;margin:0 0 10px;}
+  .cta-box p{color:var(--muted);font-size:.88rem;line-height:1.55;margin-bottom:20px;}
+  .cta-box .hero-ctas{gap:12px;}
+
+  /* footer */
+  footer{background:var(--green-950);color:#CFE0D6;padding:44px 20px 26px;}
+  footer .logo{color:var(--white);}
+  footer p.desc{font-size:.85rem;color:#9DB5AA;line-height:1.6;margin:14px 0 22px;}
+  .foot-contact{display:flex;flex-direction:column;gap:12px;margin-bottom:30px;}
+  .foot-contact .row{display:flex;align-items:center;gap:10px;font-size:.85rem;}
+  .foot-contact .ic{width:30px;height:30px;border-radius:50%;background:rgba(220,187,95,.14);color:var(--gold-400);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.85rem;}
+  .foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:30px;}
+  .foot-cols h5{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--gold-400);margin:0 0 12px;}
+  .foot-cols ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px;}
+  .foot-cols li{font-size:.76rem;color:#B9CCC1;}
+  .foot-cols li a:hover{color:var(--gold-400);}
+  .foot-social h5,.foot-flags h5{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--gold-400);margin:0 0 14px;}
+  .socials{display:flex;gap:12px;margin-bottom:30px;}
+  .socials a{width:36px;height:36px;border-radius:50%;border:1px solid rgba(220,187,95,.4);display:flex;align-items:center;justify-content:center;font-size:.85rem;}
+  .flags{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px;}
+  .flag{text-align:center;}
+  .flag .circ{width:38px;height:38px;border-radius:50%;overflow:hidden;margin:0 auto 6px;border:1px solid rgba(255,255,255,.15);}
+  .flag-emoji{display:flex;align-items:center;justify-content:center;font-size:1.4rem;background:rgba(255,255,255,.06);line-height:1;}
+  .flag span{font-size:.66rem;color:#A9C1B4;}
+  .flags-more{font-size:.76rem;color:#7C9587;margin-bottom:26px;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;text-align:center;font-size:.76rem;color:#7C9587;}
+  .foot-bottom .tagline{color:var(--gold-400);font-weight:700;letter-spacing:.04em;margin-bottom:6px;font-size:.76rem;}
+
+
+  .real-img{width:100%;height:100%;object-fit:cover;display:block;}
+  .credit{position:absolute;bottom:6px;right:10px;font-size:.6rem;color:rgba(255,255,255,.75);background:rgba(0,0,0,.35);padding:2px 8px;border-radius:999px;letter-spacing:.02em;z-index:2;}
+  .credit a{color:inherit;}
+  .map-pin{position:absolute;width:14px;height:14px;border-radius:50%;background:var(--gold-600);border:2.5px solid var(--white);box-shadow:0 2px 6px rgba(0,0,0,.3);transform:translate(-50%,-50%);transition:box-shadow .15s;}
+
+  /* ===== ADMIN PANEL (slide-in drawer) ===== */
+  #adminBtn{position:fixed;bottom:20px;left:20px;z-index:250;width:52px;height:52px;border-radius:50%;background:var(--green-950);color:var(--gold-400);border:none;display:flex;align-items:center;justify-content:center;font-size:1.2rem;cursor:pointer;box-shadow:0 14px 30px -10px rgba(0,0,0,.4);}
+
+  #adminBackdrop{position:fixed;inset:0;background:rgba(14,20,17,.4);z-index:490;opacity:0;pointer-events:none;transition:opacity .3s;}
+  #adminBackdrop.show{opacity:1;pointer-events:auto;}
+
+  #adminDrawer{position:fixed;top:0;left:0;height:100vh;width:330px;max-width:88vw;background:var(--white);z-index:500;
+    box-shadow:24px 0 60px -20px rgba(0,0,0,.4);transform:translateX(-105%);transition:transform .35s cubic-bezier(.4,0,.2,1);
+    padding:30px 24px 24px;overflow-y:auto;}
+  #adminDrawer.open{transform:translateX(0);}
+  #drawerClose{position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--cream);color:var(--ink);cursor:pointer;font-size:.85rem;}
+  .drawer-brand{font-family:'Fraunces',serif;font-weight:700;font-size:1.15rem;color:var(--green-950);display:flex;align-items:center;gap:10px;margin:6px 0 6px;}
+  .drawer-sub{font-size:.82rem;color:var(--muted);margin-bottom:22px;line-height:1.5;}
+  #adminDrawer label{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--green-900);display:block;margin:14px 0 6px;}
+  #adminDrawer input[type="text"],#adminDrawer input[type="password"]{width:100%;padding:11px 13px;border-radius:9px;border:1px solid var(--line);background:var(--cream);font-family:'Manrope',sans-serif;font-size:.88rem;color:var(--ink);}
+  #adminDrawer input[type="text"]:focus,#adminDrawer input[type="password"]:focus{outline:2px solid var(--gold-500);outline-offset:1px;}
+  #loginError{display:none;color:#B23A3A;font-size:.78rem;font-weight:700;margin-top:10px;}
+  #loginError.show{display:block;}
+  .drawer-note{font-size:.7rem;color:var(--muted);line-height:1.5;margin-top:10px;}
+  .drawer-note b{color:var(--green-900);}
+
+  #panelView{display:none;}
+  #panelView h5{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--gold-600);margin:26px 0 12px;border-top:1px solid var(--line);padding-top:20px;}
+  .drawer-row{display:flex;align-items:center;justify-content:space-between;font-size:.86rem;font-weight:700;color:var(--green-950);margin-top:6px;}
+  .switch{position:relative;display:inline-block;width:42px;height:24px;}
+  .switch input{opacity:0;width:0;height:0;}
+  .slider-track{position:absolute;cursor:pointer;inset:0;background:var(--line);border-radius:999px;transition:.2s;}
+  .slider-track::before{content:'';position:absolute;width:18px;height:18px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.3);}
+  .switch input:checked + .slider-track{background:var(--gold-600);}
+  .switch input:checked + .slider-track::before{transform:translateX(18px);}
+  .color-row{display:flex;align-items:center;justify-content:space-between;margin-top:10px;font-size:.82rem;color:var(--ink);}
+  .color-row input[type="color"]{width:38px;height:30px;border:1px solid var(--line);border-radius:7px;padding:2px;background:var(--white);cursor:pointer;}
+
+  #imageManager{display:flex;flex-direction:column;gap:8px;}
+  .img-mgr-row{display:flex;align-items:center;gap:10px;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:6px;}
+  .img-mgr-thumb{width:52px;height:40px;border-radius:7px;object-fit:cover;flex-shrink:0;background:var(--line);}
+  .img-mgr-label{flex:1;font-size:.74rem;font-weight:700;color:var(--green-950);line-height:1.25;}
+  .img-mgr-btn{width:30px;height:30px;border-radius:8px;background:var(--green-950);color:var(--gold-400);border:none;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:.75rem;flex-shrink:0;}
+  .img-mgr-btn:hover{background:var(--gold-600);color:var(--green-950);}
+
+  .social-edit-row{display:flex;align-items:center;gap:10px;margin-top:8px;}
+  .social-edit-row i{width:26px;height:26px;border-radius:7px;background:var(--green-950);color:var(--gold-400);display:flex;align-items:center;justify-content:center;font-size:.75rem;flex-shrink:0;}
+  .social-edit-row input{flex:1;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--cream);font-size:.76rem;color:var(--ink);}
+  .social-edit-row input:focus{outline:2px solid var(--gold-500);outline-offset:1px;}
+
+  .adm-btn{background:rgba(255,255,255,.1);color:var(--cream);border:1px solid rgba(220,187,95,.4);padding:9px 14px;border-radius:8px;font-size:.78rem;font-weight:700;cursor:pointer;}
+  #adminDrawer .adm-btn{background:var(--green-950);color:var(--cream);border:1px solid var(--green-950);}
+  #adminDrawer .adm-btn:hover{background:var(--gold-600);color:var(--green-950);border-color:var(--gold-600);}
+  #adminDrawer .adm-btn.danger{background:var(--white);color:#B23A3A;border-color:#B23A3A;}
+  #adminDrawer .adm-btn.danger:hover{background:#B23A3A;color:#fff;}
+  .adm-btn.full{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;margin-top:8px;}
+
+  body.admin-on [contenteditable="true"]{outline:1.5px dashed var(--gold-500);outline-offset:3px;border-radius:4px;cursor:text;}
+  body.admin-on [contenteditable="true"]:focus{outline:2px solid var(--gold-600);background:rgba(199,154,59,.06);}
+
+  .img-upload-btn{position:absolute;top:10px;right:10px;z-index:5;width:34px;height:34px;border-radius:50%;background:var(--green-950);color:var(--gold-400);border:2px solid var(--gold-500);display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:.85rem;}
+  .img-upload-btn.small{width:20px;height:20px;top:2px;right:2px;font-size:.5rem;border-width:1.5px;}
+  .icon-edit-btn{position:absolute;top:1px;right:1px;width:16px;height:16px;border-radius:50%;background:var(--gold-600);color:var(--green-950);border:none;font-size:.5rem;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:5;}
+  .icon-picker{position:absolute;z-index:600;background:var(--white);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 40px -12px rgba(0,0,0,.35);padding:10px;display:grid;grid-template-columns:repeat(6,1fr);gap:6px;width:220px;}
+  .icon-picker button{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:var(--cream);color:var(--green-900);cursor:pointer;font-size:.85rem;}
+  .icon-picker button:hover{background:var(--gold-100);border-color:var(--gold-500);}
+  .icon-picker-tools{grid-column:1/-1;display:flex;align-items:center;gap:6px;padding-bottom:8px;margin-bottom:4px;border-bottom:1px solid var(--line);}
+  .icon-picker-tools input[type="color"]{width:32px;height:32px;border:1px solid var(--line);border-radius:8px;padding:2px;cursor:pointer;flex-shrink:0;}
+  .icon-upload-btn{flex:1;width:auto !important;height:32px !important;font-size:.66rem !important;font-weight:700;display:flex;align-items:center;justify-content:center;gap:5px;background:var(--green-950) !important;color:var(--gold-400) !important;border:none !important;}
+  .icon-upload-btn:hover{background:var(--gold-600) !important;color:var(--green-950) !important;}
+  .custom-icon-img{width:16px;height:16px;object-fit:contain;border-radius:3px;display:inline-block;vertical-align:middle;}
+
+  body.admin-on .map-pin{cursor:grab;box-shadow:0 0 0 3px rgba(199,154,59,.35);}
+  body.admin-on .map-pin:active{cursor:grabbing;}
+  body.admin-on .map-admin-controls{display:block !important;}
+  .pin-remove{position:absolute;top:-8px;right:-8px;width:14px;height:14px;border-radius:50%;background:#B23A3A;color:#fff;font-size:.5rem;line-height:14px;text-align:center;cursor:pointer;}
+  .pin-label{position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-size:.62rem;font-weight:700;color:var(--green-950);background:var(--white);padding:1px 6px;border-radius:6px;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.15);}
+
+  .fab{position:fixed;bottom:20px;right:20px;z-index:200;width:52px;height:52px;border-radius:50%;background:#1FAF52;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.4rem;box-shadow:0 14px 30px -10px rgba(0,0,0,.4);}
+
+  @media(min-width:900px){
+    .wrap{max-width:1180px;}
+    .hero{padding:70px 20px;}
+    .hero .container-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+    .hero h1{font-size:3.4rem;}
+    .hero-ctas{flex-direction:row;}
+    .btn{width:auto;}
+    .bag-scene{margin-bottom:0;aspect-ratio:1/.95;}
+    .trust-grid{grid-template-columns:repeat(6,1fr);}
+    .stat-section{border-radius:32px;padding:56px 40px;}
+    .stat-section .container-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;}
+    .ind-grid{grid-template-columns:repeat(6,1fr);}
+    .range-list{display:grid;grid-template-columns:repeat(3,1fr);}
+    .icon-grid-2{grid-template-columns:repeat(6,1fr);}
+    .mfg-media{aspect-ratio:16/8;}
+    .checklist{display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;}
+    .flow-grid{grid-template-columns:repeat(7,1fr);}
+    .flow-single{display:none;}
+    .gov-grid{grid-template-columns:repeat(3,1fr);}
+    .gov-grid2{grid-template-columns:repeat(2,1fr);max-width:500px;}
+    .cta-box{margin:0;padding:50px;display:flex;justify-content:space-between;align-items:center;gap:40px;}
+    .cta-box .hero-ctas{flex-shrink:0;}
+    .foot-cols{grid-template-columns:repeat(3,1fr);max-width:600px;}
+  }
+</style>
+</head>
+<body>
+
+<div id="adminBackdrop"></div>
+<aside id="adminDrawer">
+  <button id="drawerClose" aria-label="Close admin panel"><i class="fa-solid fa-xmark"></i></button>
+
+  <div id="loginView">
+    <div class="drawer-brand"><i class="fa-solid fa-user-shield"></i> Admin Login</div>
+    <p class="drawer-sub">Sign in to edit content, images, icons and theme colours.</p>
+    <label>Username</label>
+    <input type="text" id="loginUser" autocomplete="username" placeholder="admin">
+    <label>Password</label>
+    <input type="password" id="loginPass" autocomplete="current-password" placeholder="••••••••">
+    <button class="adm-btn full" id="loginSubmit">Login</button>
+    <div id="loginError">Incorrect username or password.</div>
+    <p class="drawer-note">Demo credentials — <b>username:</b> admin &nbsp; <b>password:</b> bagybliss2026</p>
+  </div>
+
+  <div id="panelView">
+    <div class="drawer-brand"><i class="fa-solid fa-user-shield"></i> Admin Panel</div>
+
+    <div class="drawer-row">
+      <span>Edit Mode</span>
+      <label class="switch"><input type="checkbox" id="editModeToggle" checked><span class="slider-track"></span></label>
+    </div>
+    <p class="drawer-note">When on: click text to edit it, hover images to upload replacements, click ✎ on icons to swap them, drag map pins to move them.</p>
+
+    <h5>Site Images</h5>
+    <p class="drawer-note" style="margin-top:0;">Preview every photo on the site and upload a replacement straight from here.</p>
+    <div id="imageManager"></div>
+
+    <h5>Theme Colours</h5>
+    <div class="color-row"><label>Primary (Green)</label><input type="color" id="colPrimary" value="#0E3B2E"></div>
+    <div class="color-row"><label>Secondary (Gold)</label><input type="color" id="colSecondary" value="#C79A3B"></div>
+    <div class="color-row"><label>Background</label><input type="color" id="colBg" value="#FAF8F2"></div>
+    <div class="color-row"><label>Text</label><input type="color" id="colText" value="#222222"></div>
+    <button class="adm-btn full" id="resetTheme" style="margin-top:8px;">Reset Default Colours</button>
+
+    <h5>Map</h5>
+    <button class="adm-btn full" id="addPinBtnDrawer"><i class="fa-solid fa-map-pin"></i> Add Map Pin</button>
+
+    <h5>Social Links</h5>
+    <div class="social-edit-row"><i class="fa-brands fa-instagram"></i><input type="text" id="socialInstagram" placeholder="https://instagram.com/yourbrand"></div>
+    <div class="social-edit-row"><i class="fa-brands fa-whatsapp"></i><input type="text" id="socialWhatsapp" placeholder="https://wa.me/91XXXXXXXXXX"></div>
+    <div class="social-edit-row"><i class="fa-brands fa-facebook-f"></i><input type="text" id="socialFacebook" placeholder="https://facebook.com/yourbrand"></div>
+    <div class="social-edit-row"><i class="fa-brands fa-linkedin-in"></i><input type="text" id="socialLinkedin" placeholder="https://linkedin.com/company/yourbrand"></div>
+    <div class="social-edit-row"><i class="fa-brands fa-youtube"></i><input type="text" id="socialYoutube" placeholder="https://youtube.com/@yourbrand"></div>
+    <p class="drawer-note" style="margin-top:0;">Updates every Instagram / WhatsApp / Facebook / LinkedIn / YouTube link on the site at once (footer, floating button, menu).</p>
+
+    <h5>Your Data</h5>
+    <button class="adm-btn full" id="btnSave"><i class="fa-solid fa-download"></i> Save (Export JSON)</button>
+    <button class="adm-btn full" id="btnLoad"><i class="fa-solid fa-upload"></i> Load Site Data</button>
+    <p class="drawer-note">Nothing is saved to a server. Export downloads a JSON file with all your edits, images and theme — Load restores it into a fresh copy of this page.</p>
+
+    <button class="adm-btn full danger" id="btnLogout" style="margin-top:14px;">Logout</button>
+  </div>
+</aside>
+<input type="file" id="fileLoadInput" accept="application/json" style="display:none;">
+<input type="file" id="fileImgInput" accept="image/*" style="display:none;">
+
+<button id="adminBtn" title="Admin Panel" aria-label="Open admin panel"><i class="fa-solid fa-user-shield"></i></button>
+
+<header>
+
+  <div class="nav-wrap">
+    <div class="logo">
+      <svg class="badge" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="none" stroke="#C79A3B" stroke-width="1.4"/><path d="M20 6 L23 17 L34 20 L23 23 L20 34 L17 23 L6 20 L17 17 Z" fill="#C79A3B"/></svg>
+      BAGYBLISS<sup>™</sup>
+    </div>
+    <button class="menu-btn" id="navOpenBtn"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div id="navBackdrop"></div>
+<aside id="navDrawer">
+  <button id="navDrawerClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <div class="nav-brand">BAGYBLISS<sup>™</sup></div>
+  <p class="nav-tagline">Every Bag Carries Your Brand</p>
+
+  <nav class="nav-list">
+    <a href="#home" class="nav-item"><span class="ic"><i class="fa-solid fa-house"></i></span><span class="nav-label">Home</span></a>
+    <a href="#range" class="nav-item"><span class="ic"><i class="fa-solid fa-bag-shopping"></i></span><span class="nav-label">Our Products</span></a>
+    <a href="#industries" class="nav-item"><span class="ic"><i class="fa-solid fa-industry"></i></span><span class="nav-label">Industries</span></a>
+    <a href="#manufacturing" class="nav-item"><span class="ic"><i class="fa-solid fa-gears"></i></span><span class="nav-label">Manufacturing</span></a>
+    <a href="#government" class="nav-item"><span class="ic"><i class="fa-solid fa-landmark"></i></span><span class="nav-label">Government Supply</span></a>
+    <a href="#faq" class="nav-item"><span class="ic"><i class="fa-solid fa-circle-question"></i></span><span class="nav-label">FAQs</span></a>
+    <a href="#contact" class="nav-item"><span class="ic"><i class="fa-solid fa-envelope"></i></span><span class="nav-label">Contact</span></a>
+  </nav>
+
+  <p class="nav-care-note">For any assistance related to your order or product, please contact us</p>
+  <div class="nav-care-title"><i class="fa-solid fa-headset"></i> Customer Care Executive</div>
+  <div class="nav-contact-row"><i class="fa-solid fa-phone"></i> +91 84604 88880 (Call / WhatsApp)</div>
+  <div class="nav-contact-row"><i class="fa-solid fa-envelope"></i> support@bagybliss.com</div>
+  <div class="nav-contact-row"><i class="fa-solid fa-location-dot"></i> Gujarat, India</div>
+
+  <p class="nav-follow-title">Follow Us</p>
+  <div class="socials nav-socials">
+    <a href="#" data-social="instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://wa.me/918460488880" data-social="whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="#" data-social="facebook"><i class="fa-brands fa-facebook-f"></i></a>
+  </div>
+  <p class="nav-copyright">© 2026 BagyBliss. Designed &amp; Manufactured in India.</p>
+</aside>
+
+<!-- HERO -->
+<section class="hero" style="padding-bottom:0;">
+  <div class="container-inner">
+    <div>
+      <span class="eyebrow">Premium Custom Bag<br>Manufacturing</span>
+      <h1 data-aos="fade-up">Every Bag Carries Your Brand<span class="dot">.</span></h1>
+      <p class="sub" data-aos="fade-up" data-aos-delay="60">Premium custom bag manufacturing for businesses, built for impact and excellence.</p>
+      <div class="bag-scene" data-aos="fade-up" data-aos-delay="100">
+        <img class="real-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Quechua%20backpack%20-%20A.jpg" alt="Premium backpack">
+        <span class="credit">Photo: Wikimedia Commons (CC0)</span>
+      </div>
+      <div class="hero-ctas" data-aos="fade-up" data-aos-delay="140">
+        <a href="#contact" class="btn btn-dark">Request a Quote →</a>
+        <a href="#" class="btn btn-line">Download Company Profile ⬇</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="cap">Trusted by Leading Businesses</div>
+  <div class="marquee" data-aos="fade-up">
+    <div class="marquee-track">
+      <div class="marquee-item"><img class="real-img marquee-logo" src="https://i.ibb.co/v66wN4Tc/ELEVEN-ENTERPRISE-2-1.png" alt="Eleven Enterprise"></div>
+      <div class="marquee-item"><img class="real-img marquee-logo" src="https://i.ibb.co/cXShjrxD/FINAL-LOGO-05-04-2024-1.png" alt="Client logo"></div>
+      <div class="marquee-item"><span class="marquee-badge"><i class="fa-solid fa-star"></i> GeM Registered</span></div>
+      <div class="marquee-item"><span class="marquee-badge"><i class="fa-solid fa-plane"></i> Export Ready</span></div>
+      <div class="marquee-item"><span class="marquee-badge"><i class="fa-solid fa-circle-check"></i> ISO Quality</span></div>
+      <div class="marquee-item"><span class="marquee-badge"><i class="fa-solid fa-truck-fast"></i> PAN India Delivery</span></div>
+      <!-- duplicate set for seamless loop -->
+      <div class="marquee-item"><img class="marquee-logo" src="https://i.ibb.co/v66wN4Tc/ELEVEN-ENTERPRISE-2-1.png" alt="Eleven Enterprise" aria-hidden="true"></div>
+      <div class="marquee-item"><img class="marquee-logo" src="https://i.ibb.co/cXShjrxD/FINAL-LOGO-05-04-2024-1.png" alt="Client logo" aria-hidden="true"></div>
+      <div class="marquee-item"><span class="marquee-badge"><i class="fa-solid fa-star"></i> GeM Registered</span></div>
+      <div class="marquee-item"><span class="marquee-badge"><i class="fa-solid fa-plane"></i> Export Ready</span></div>
+      <div class="marquee-item"><span class="marquee-badge"><i class="fa-solid fa-circle-check"></i> ISO Quality</span></div>
+      <div class="marquee-item"><span class="marquee-badge"><i class="fa-solid fa-truck-fast"></i> PAN India Delivery</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stat-section">
+  <div class="container-inner" data-aos="fade-up">
+    <span class="eyebrow">The Power of Branding</span>
+    <div class="big-num">5,00,000</div>
+    <div class="cap2">Daily Brand Impressions</div>
+    <p class="desc">1,000 branded bags seen by just 500 people daily create powerful, long-lasting brand visibility.</p>
+    <hr>
+    <div class="stat-rows">
+      <div class="stat-row"><div class="ic"><i class="fa-solid fa-bag-shopping"></i></div><div><strong>1,000</strong><span>Branded Bags</span></div></div>
+      <div class="stat-row"><div class="ic"><i class="fa-solid fa-eye"></i></div><div><strong>5,00,000</strong><span>Daily Impressions</span></div></div>
+      <div class="stat-row"><div class="ic"><i class="fa-solid fa-chart-line"></i></div><div><strong>18+ Crore</strong><span>Yearly Impressions</span></div></div>
+    </div>
+    <div class="foot-note">*Actual impressions may vary.</div>
+  </div>
+</div>
+
+<!-- INDUSTRIES -->
+<section id="industries">
+  <div class="sec-head upper">
+    <span class="eyebrow">Who We Serve</span>
+    <h2>Industries We Serve</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="ind-grid" data-aos="fade-up">
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-building"></i></div><p>Corporate</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-briefcase-medical"></i></div><p>Healthcare</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-flask"></i></div><p>Laboratories</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-landmark"></i></div><p>Government</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-graduation-cap"></i></div><p>Education</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-truck"></i></div><p>Logistics</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-bell-concierge"></i></div><p>Hospitality</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-store"></i></div><p>Retail</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-plane"></i></div><p>Export</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-building-columns"></i></div><p>Banks &amp; Insurance</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-boxes-stacked"></i></div><p>FMCG</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-ellipsis"></i></div><p>More</p></div>
+  </div>
+</section>
+
+<!-- PREMIUM RANGE -->
+<section id="range">
+  <div class="sec-head upper">
+    <span class="eyebrow">Our Catalogue</span>
+    <h2>Our Premium Range</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="range-list" data-aos="fade-up">
+    <div class="range-card"><div class="range-thumb"><i class="fa-solid fa-briefcase"></i></div><h4>Corporate Bags</h4><div class="range-arrow"><i class="fa-solid fa-arrow-right"></i></div></div>
+    <div class="range-card"><div class="range-thumb"><img class="real-img" style="border-radius:12px;" src="https://commons.wikimedia.org/wiki/Special:FilePath/High%20Sierra%20backpack.JPG" alt="Laptop backpack"></div><h4>Laptop Bags</h4><div class="range-arrow"><i class="fa-solid fa-arrow-right"></i></div></div>
+    <div class="range-card"><div class="range-thumb"><i class="fa-solid fa-suitcase-rolling"></i></div><h4>Travel &amp; Duffel Bags</h4><div class="range-arrow"><i class="fa-solid fa-arrow-right"></i></div></div>
+    <div class="range-card"><div class="range-thumb"><i class="fa-solid fa-folder-open"></i></div><h4>Conference Bags</h4><div class="range-arrow"><i class="fa-solid fa-arrow-right"></i></div></div>
+    <div class="range-card"><div class="range-thumb"><i class="fa-solid fa-leaf"></i></div><h4>Eco &amp; Jute Bags</h4><div class="range-arrow"><i class="fa-solid fa-arrow-right"></i></div></div>
+    <div class="range-card"><div class="range-thumb"><i class="fa-solid fa-toolbox"></i></div><h4>Trolley &amp; Tool Bags</h4><div class="range-arrow"><i class="fa-solid fa-arrow-right"></i></div></div>
+  </div>
+</section>
+
+<!-- MANUFACTURING -->
+<section id="manufacturing">
+  <div class="sec-head upper">
+    <span class="eyebrow">How We Work</span>
+    <h2>Manufacturing Excellence</h2>
+    <div class="rule"></div>
+    <p class="sub2">From design to dispatch, we ensure precision, quality and on-time delivery at every step.</p>
+  </div>
+  <div class="mfg-media" data-aos="fade-up">
+    <img class="real-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Alpha%20Factory-Sewing%20Floor%2080-90.jpg" alt="Bag manufacturing factory floor">
+    <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+    <span class="credit">Photo: Wikimedia Commons (CC BY 3.0)</span>
+  </div>
+  <div class="icon-grid-2" data-aos="fade-up">
+    <div class="igc"><div class="ic"><i class="fa-solid fa-pen-ruler"></i></div><p>Design &amp; Development</p></div>
+    <div class="igc"><div class="ic"><i class="fa-solid fa-gem"></i></div><p>Premium Materials</p></div>
+    <div class="igc"><div class="ic"><i class="fa-solid fa-gears"></i></div><p>Precision Manufacturing</p></div>
+    <div class="igc"><div class="ic"><i class="fa-solid fa-circle-check"></i></div><p>Quality Check</p></div>
+    <div class="igc"><div class="ic"><i class="fa-solid fa-box"></i></div><p>Secure Packaging</p></div>
+    <div class="igc"><div class="ic"><i class="fa-solid fa-truck-fast"></i></div><p>On-time Delivery</p></div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE / CHECKLIST -->
+<div class="checklist-section" data-aos="fade-up">
+  <div class="sec-head upper">
+    <span class="eyebrow">The BagyBliss Advantage</span>
+    <h2>Why Businesses Choose BagyBliss</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="checklist">
+    <div class="check-item"><span class="tick"><i class="fa-solid fa-check"></i></span>Custom Design &amp; Branding</div>
+    <div class="check-item"><span class="tick"><i class="fa-solid fa-check"></i></span>Premium Quality Materials</div>
+    <div class="check-item"><span class="tick"><i class="fa-solid fa-check"></i></span>Advanced Manufacturing</div>
+    <div class="check-item"><span class="tick"><i class="fa-solid fa-check"></i></span>Factory Direct Pricing</div>
+    <div class="check-item"><span class="tick"><i class="fa-solid fa-check"></i></span>On-time Delivery</div>
+    <div class="check-item"><span class="tick"><i class="fa-solid fa-check"></i></span>Low MOQ for Bulk Orders</div>
+    <div class="check-item"><span class="tick"><i class="fa-solid fa-check"></i></span>Global Export Support</div>
+    <div class="check-item"><span class="tick"><i class="fa-solid fa-check"></i></span>Dedicated B2B Support</div>
+  </div>
+</div>
+
+<!-- GLOBAL PRESENCE -->
+<section>
+  <div class="sec-head upper">
+    <span class="eyebrow">Worldwide Reach</span>
+    <h2>Global Presence</h2>
+    <div class="rule"></div>
+    <p class="sub2">Made in India. Delivered Worldwide.</p>
+  </div>
+  <div class="map-card" id="mapCard" data-aos="fade-up">
+    <img class="real-img" style="object-fit:contain;background:#fff;" src="https://commons.wikimedia.org/wiki/Special:FilePath/BlankMap-World.svg" alt="World map showing BagyBliss export markets">
+    <span class="credit" style="color:#5C6C61;background:rgba(255,255,255,.75);">Map: Wikimedia Commons (Public Domain)</span>
+  </div>
+  <div class="map-admin-controls" style="display:none;margin-bottom:16px;">
+    <button class="adm-btn" id="addPinBtn" type="button">+ Add Pin</button>
+    <span style="font-size:.7rem;color:var(--muted);margin-left:8px;">Drag pins to reposition. Click a pin's × to remove it.</span>
+  </div>
+  <a href="#contact" class="btn btn-dark" data-aos="fade-up">Explore Export Markets →</a>
+</section>
+
+<!-- OUR PROCESS -->
+<section>
+  <div class="sec-head upper">
+    <span class="eyebrow">Step by Step</span>
+    <h2>Our Process</h2>
+    <div class="rule"></div>
+    <p class="sub2">A seamless process from idea to delivery.</p>
+  </div>
+  <div class="flow-grid" data-aos="fade-up">
+    <div class="flow-step"><div class="circ"><i class="fa-solid fa-comment-dots"></i></div><p>Enquiry</p></div>
+    <div class="flow-step"><div class="circ"><i class="fa-solid fa-pen-ruler"></i></div><p>Design</p></div>
+    <div class="flow-step"><div class="circ"><i class="fa-solid fa-box-open"></i></div><p>Sample</p></div>
+    <div class="flow-step"><div class="circ"><i class="fa-solid fa-circle-check"></i></div><p>Approval</p></div>
+    <div class="flow-step"><div class="circ"><i class="fa-solid fa-industry"></i></div><p>Manufacturing</p></div>
+    <div class="flow-step"><div class="circ"><i class="fa-solid fa-magnifying-glass"></i></div><p>Quality Check</p></div>
+    <div class="flow-step"><div class="circ"><i class="fa-solid fa-truck"></i></div><p>Dispatch</p></div>
+  </div>
+</section>
+
+<!-- CLIENT REVIEWS SLIDER -->
+<section>
+  <div class="sec-head upper">
+    <span class="eyebrow">Testimonials</span>
+    <h2>What Our Clients Say</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="review-slider" id="reviewSlider">
+    <div class="review-track" id="reviewTrack">
+      <div class="review-slide">
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="review-quote">"BagyBliss handled our entire corporate gifting order — sampling to delivery — without a single delay. The quality was exactly what we briefed."</p>
+        <div class="review-who"><div class="review-avatar"></div><div><h4>Rohan Mehta</h4><p>Head of Admin, National Retail Chain</p></div></div>
+      </div>
+      <div class="review-slide">
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="review-quote">"Our logo, our specs, our timeline — exactly as briefed. Quality has been consistent across every single batch we've ordered."</p>
+        <div class="review-who"><div class="review-avatar"></div><div><h4>Priya Nair</h4><p>Procurement Manager, Healthcare Group</p></div></div>
+      </div>
+      <div class="review-slide">
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+        <p class="review-quote">"Export documentation and shipping were seamless. It felt like working with a much larger, more established supplier."</p>
+        <div class="review-who"><div class="review-avatar"></div><div><h4>Ahmed Al-Farsi</h4><p>Operations Lead, Export Distributor, UAE</p></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="dots" id="reviewDots"><span class="on" data-i="0"></span><span data-i="1"></span><span data-i="2"></span></div>
+  <p class="drawer-note" style="text-align:center;margin-top:10px;">Sample reviews shown for preview — replace with real client quotes from the admin panel before launch.</p>
+</section>
+
+<!-- CLIENT STORIES -->
+<section>
+  <div class="sec-head upper">
+    <span class="eyebrow">Proof, Not Promises</span>
+    <h2>Client Stories</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="story-card" data-aos="fade-up">
+    <img class="real-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/School%20bag%20backpack.jpg" alt="Branded backpacks delivered to client">
+    <span class="credit" style="bottom:auto;top:6px;">Photo: Wikimedia Commons (CC BY-SA 3.0)</span>
+    <div class="story-overlay">
+      <span class="tag">Corporate</span>
+      <h4>Branded Welcome Kits for a Leading IT Company</h4>
+      <p>20,000+ premium backpacks delivered pan India.</p>
+      <span class="link">View Case Study →</span>
+    </div>
+  </div>
+  <div class="dots"><span class="on"></span><span></span><span></span></div>
+</section>
+
+<!-- GOVERNMENT -->
+<section id="government">
+  <div class="sec-head upper">
+    <span class="eyebrow">Empanelled &amp; Compliant</span>
+    <h2>Government &amp; Corporate Supply</h2>
+    <div class="rule"></div>
+    <p class="sub2">We are a trusted supplier for government departments, PSUs and large corporates.</p>
+  </div>
+  <div class="gov-media" data-aos="fade-up">
+    <img class="real-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Building%20of%20The%20Supreme%20Court%20of%20India.jpg" alt="Supreme Court of India, New Delhi — government building">
+    <span class="credit">Supreme Court of India, New Delhi — Wikimedia Commons (CC BY-SA 4.0)</span>
+  </div>
+  <div class="gov-grid" data-aos="fade-up">
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-star"></i></div><p>GeM Registered</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-shield-halved"></i></div><p>PSU Supplier</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-train"></i></div><p>Railway Approved</p></div>
+  </div>
+  <div class="gov-grid2" data-aos="fade-up">
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-landmark"></i></div><p>Govt. Departments</p></div>
+    <div class="ind-item"><div class="ic"><i class="fa-solid fa-flask"></i></div><p>Hospitals &amp; Labs</p></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="sec-head upper">
+    <span class="eyebrow">Questions?</span>
+    <h2>Frequently Asked Questions</h2>
+    <div class="rule"></div>
+  </div>
+  <div>
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q"><span>What is your minimum order quantity?</span><span class="plus">+</span></div>
+      <div class="faq-a">MOQ varies by product category — most start from low volumes suited to growing businesses. Share your requirement for an exact number.</div>
+    </div>
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q"><span>Can you customize bags with our logo?</span><span class="plus">+</span></div>
+      <div class="faq-a">Yes — embroidery, screen printing and woven labels are all available, applied to your brand guidelines.</div>
+    </div>
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q"><span>Do you provide sample before bulk order?</span><span class="plus">+</span></div>
+      <div class="faq-a">Yes, a physical sample is produced and shared for approval before the full order goes into production.</div>
+    </div>
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q"><span>What is your delivery time?</span><span class="plus">+</span></div>
+      <div class="faq-a">Timelines depend on order size and customization complexity — a firm schedule is confirmed after sample approval.</div>
+    </div>
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q"><span>Do you export internationally?</span><span class="plus">+</span></div>
+      <div class="faq-a">Yes, we handle export documentation and shipping to the UAE, Saudi Arabia, USA, UK and Europe.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BOX -->
+<div class="cta-box" data-aos="fade-up">
+  <div>
+    <h3>Let's Build Your Brand Together</h3>
+    <p>High-quality bags that create impact and elevate your brand.</p>
+  </div>
+  <div class="hero-ctas">
+    <a href="#contact" class="btn btn-dark">Request a Quote →</a>
+    <a href="#" class="btn btn-line">Download Company Profile ⬇</a>
+  </div>
+</div>
+
+<div style="height:40px;"></div>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="logo"><svg class="badge" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="none" stroke="#D9B764" stroke-width="1.4"/><path d="M20 6 L23 17 L34 20 L23 23 L20 34 L17 23 L6 20 L17 17 Z" fill="#D9B764"/></svg>BAGYBLISS<sup>™</sup></div>
+  <p class="desc">Premium custom bag manufacturing for businesses worldwide.</p>
+  <div class="foot-contact">
+    <div class="row"><div class="ic"><i class="fa-solid fa-phone"></i></div>+91 84604 88880</div>
+    <div class="row"><div class="ic"><i class="fa-solid fa-envelope"></i></div>support@bagybliss.com</div>
+    <div class="row"><div class="ic"><i class="fa-solid fa-location-dot"></i></div>Gujarat, India</div>
+    <div class="row"><div class="ic"><i class="fa-brands fa-whatsapp"></i></div>WhatsApp Business</div>
+  </div>
+  <div class="foot-cols">
+    <div><h5>Quick Links</h5><ul><li><a href="#about">About Us</a></li><li><a href="#range">Products</a></li><li><a href="#industries">Industries</a></li><li><a href="#manufacturing">Manufacturing</a></li><li><a href="#contact">Contact Us</a></li></ul></div>
+    <div><h5>Solutions</h5><ul><li><a href="#">Corporate Gifting</a></li><li><a href="#">Promotional Bags</a></li><li><a href="#">OEM Manufacturing</a></li><li><a href="#">Private Label</a></li><li><a href="#government">Government Supply</a></li><li><a href="#">Export Solutions</a></li></ul></div>
+    <div><h5>Resources</h5><ul><li><a href="#">Company Profile</a></li><li><a href="#">Product Catalogue</a></li><li><a href="#">Blog</a></li><li><a href="#faq">FAQs</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms &amp; Conditions</a></li></ul></div>
+  </div>
+  <div class="foot-social">
+    <h5>Follow Us</h5>
+    <div class="socials"><a href="#" data-social="linkedin"><i class="fa-brands fa-linkedin-in"></i></a><a href="#" data-social="instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" data-social="facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" data-social="youtube"><i class="fa-brands fa-youtube"></i></a></div>
+  </div>
+  <div class="foot-flags">
+    <h5>Global Presence</h5>
+    <p style="font-size:.78rem;color:#A9C1B4;margin-bottom:16px;">Made in India. Delivered Worldwide.</p>
+    <div class="flags">
+      <div class="flag"><div class="circ flag-emoji">🇮🇳</div><span>India</span></div>
+      <div class="flag"><div class="circ flag-emoji">🇦🇪</div><span>UAE</span></div>
+      <div class="flag"><div class="circ flag-emoji">🇸🇦</div><span>Saudi Arabia</span></div>
+      <div class="flag"><div class="circ flag-emoji">🇺🇸</div><span>USA</span></div>
+      <div class="flag"><div class="circ flag-emoji">🇬🇧</div><span>UK</span></div>
+      <div class="flag"><div class="circ flag-emoji">🇪🇺</div><span>Europe</span></div>
+    </div>
+    <p class="flags-more">&amp; many more countries</p>
+  </div>
+  <div class="foot-bottom">
+    <div>© 2026 BAGYBLISS™</div>
+    <div class="tagline" style="margin-top:14px;">Luxury &nbsp;|&nbsp; Utility &nbsp;|&nbsp; Innovation</div>
+    <div>Designed &amp; Manufactured in India</div>
+  </div>
+</footer>
+
+<a href="https://wa.me/918460488880" class="fab" data-social="whatsapp" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script>
+  AOS.init({duration:700, once:true, offset:60});
+
+  /* ================= ADMIN PANEL ================= */
+  // Demo-only client-side gate — NOT real security. Credentials are hashed (SHA-256) so they
+  // aren't sitting in the source as plain text, but anyone can still read this JS in devtools.
+  // For a real login, this needs a proper backend with server-side auth.
+  const ADMIN_USER = 'admin';
+  const ADMIN_HASH = '038fdea06bda0d0d4a30df6a0c3b46f8ca276837e1308ca34fa5d35506f7d4ba'; // sha256("bagybliss2026")
+
+  async function sha256(text){
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+    return Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,'0')).join('');
+  }
+
+  const DEFAULT_THEME = { primary:'#0E3B2E', secondary:'#C79A3B', bg:'#FAF8F2', text:'#222222' };
+  function shadeColor(hex, percent){
+    hex = hex.replace('#','');
+    let r=parseInt(hex.substring(0,2),16), g=parseInt(hex.substring(2,4),16), b=parseInt(hex.substring(4,6),16);
+    r=Math.min(255,Math.max(0,Math.round(r+(percent/100)*255)));
+    g=Math.min(255,Math.max(0,Math.round(g+(percent/100)*255)));
+    b=Math.min(255,Math.max(0,Math.round(b+(percent/100)*255)));
+    return '#'+[r,g,b].map(x=>x.toString(16).padStart(2,'0')).join('');
+  }
+  function applyTheme(t){
+    const root=document.documentElement.style;
+    root.setProperty('--green-950', t.primary);
+    root.setProperty('--green-900', shadeColor(t.primary, 8));
+    root.setProperty('--green-800', shadeColor(t.primary, 16));
+    root.setProperty('--gold-600', t.secondary);
+    root.setProperty('--gold-500', t.secondary);
+    root.setProperty('--gold-400', shadeColor(t.secondary, 14));
+    root.setProperty('--gold-100', shadeColor(t.secondary, 55));
+    root.setProperty('--cream', t.bg);
+    root.setProperty('--cream-2', shadeColor(t.bg, -4));
+    root.setProperty('--ink', t.text);
+  }
+  let currentTheme = {...DEFAULT_THEME};
+
+  const ICONS = ['fa-solid fa-star','fa-solid fa-bag-shopping','fa-solid fa-briefcase','fa-solid fa-truck','fa-solid fa-truck-fast',
+    'fa-solid fa-box','fa-solid fa-boxes-stacked','fa-solid fa-gem','fa-solid fa-gears','fa-solid fa-circle-check','fa-solid fa-check',
+    'fa-solid fa-shield-halved','fa-solid fa-landmark','fa-solid fa-building','fa-solid fa-building-columns','fa-solid fa-graduation-cap',
+    'fa-solid fa-flask','fa-solid fa-store','fa-solid fa-plane','fa-solid fa-train','fa-solid fa-industry','fa-solid fa-magnifying-glass',
+    'fa-solid fa-pen-ruler','fa-solid fa-box-open','fa-solid fa-comment-dots','fa-solid fa-chart-line','fa-solid fa-eye','fa-solid fa-leaf',
+    'fa-solid fa-toolbox','fa-solid fa-suitcase-rolling','fa-solid fa-folder-open','fa-solid fa-phone','fa-solid fa-envelope',
+    'fa-solid fa-location-dot','fa-solid fa-play','fa-brands fa-whatsapp','fa-brands fa-linkedin-in','fa-brands fa-instagram',
+    'fa-brands fa-facebook-f','fa-brands fa-youtube'];
+
+  function wrapTrailingText(containerSelector, cls){
+    document.querySelectorAll(containerSelector).forEach(box=>{
+      box.childNodes.forEach(node=>{
+        if(node.nodeType===3 && node.textContent.trim().length){
+          const span=document.createElement('span');
+          span.className=cls;
+          span.textContent=node.textContent;
+          box.replaceChild(span,node);
+        }
+      });
+    });
+  }
+  wrapTrailingText('.check-item','ci-text');
+  wrapTrailingText('.foot-contact .row','ci-text');
+
+  let textEls = Array.from(document.querySelectorAll(
+    'h1,h2,h3,h4,p,li,span.eyebrow,span.link,.stat-row strong,.stat-row span,.foot-bottom > div,.tagline,.faq-a,.faq-q > span:first-child,.ci-text'
+  )).filter(el=>{
+    if(el.closest('#adminDrawer')) return false;
+    if(el.querySelector('i,img,svg')) return false;
+    if(!el.textContent.trim()) return false;
+    return true;
+  });
+
+  let imgEls = Array.from(document.querySelectorAll('img.real-img'));
+  const IMAGE_LABELS = ['Hero — Backpack Photo','Trusted-By Logo 1 (Eleven Enterprise)','Trusted-By Logo 2','Product — Laptop Bag Thumbnail','Manufacturing Facility Photo','World Map','Client Story Photo','Government Building Photo'];
+
+  function syncThumb(img){
+    const idx = imgEls.indexOf(img);
+    const thumbs = document.querySelectorAll('.img-mgr-thumb');
+    if(idx>-1 && thumbs[idx]) thumbs[idx].src = img.src;
+  }
+
+  function buildImageManager(){
+    const box = document.getElementById('imageManager');
+    box.innerHTML='';
+    imgEls.forEach((img,i)=>{
+      const row=document.createElement('div');
+      row.className='img-mgr-row';
+      const thumb=document.createElement('img');
+      thumb.className='img-mgr-thumb'; thumb.src=img.src;
+      const label=document.createElement('span');
+      label.className='img-mgr-label'; label.textContent=IMAGE_LABELS[i] || ('Image '+(i+1));
+      const btn=document.createElement('button');
+      btn.type='button'; btn.className='img-mgr-btn'; btn.innerHTML='<i class="fa-solid fa-camera"></i>';
+      btn.onclick=()=>{
+        fileImgInput.onchange=(e)=>{
+          const file=e.target.files[0]; if(!file) return;
+          const reader=new FileReader();
+          reader.onload=ev=>{ img.src=ev.target.result; thumb.src=ev.target.result; syncMarqueeDupes(img); };
+          reader.readAsDataURL(file);
+        };
+        fileImgInput.click();
+      };
+      row.append(thumb,label,btn);
+      box.appendChild(row);
+    });
+  }
+
+  let iconEls = Array.from(document.querySelectorAll('.ic i, .tick i, .range-thumb i, .circ i, .play-btn i'));
+
+  let pins = Array.from(document.querySelectorAll('#mapCard .map-pin')).map(p=>({
+    label: p.getAttribute('title')||'Location',
+    x: parseFloat(p.style.left), y: parseFloat(p.style.top)
+  }));
+  document.querySelectorAll('#mapCard .map-pin').forEach(p=>p.remove());
+
+  const mapCard = document.getElementById('mapCard');
+  function renderPins(){
+    mapCard.querySelectorAll('.map-pin').forEach(p=>p.remove());
+    pins.forEach((pin,i)=>{
+      const el=document.createElement('div');
+      el.className='map-pin';
+      el.style.left=pin.x+'%'; el.style.top=pin.y+'%';
+      el.title=pin.label;
+      const lbl=document.createElement('span'); lbl.className='pin-label'; lbl.textContent=pin.label;
+      el.appendChild(lbl);
+      if(document.body.classList.contains('admin-on')){
+        const rm=document.createElement('span'); rm.className='pin-remove'; rm.textContent='×';
+        rm.onclick=(e)=>{e.stopPropagation(); pins.splice(i,1); renderPins();};
+        el.appendChild(rm);
+        el.addEventListener('pointerdown', startDrag);
+      }
+      mapCard.appendChild(el);
+    });
+  }
+  function startDrag(e){
+    const pinEl=e.currentTarget;
+    const idx=Array.from(mapCard.querySelectorAll('.map-pin')).indexOf(pinEl);
+    e.preventDefault();
+    function move(ev){
+      const rect=mapCard.getBoundingClientRect();
+      let x=((ev.clientX-rect.left)/rect.width)*100;
+      let y=((ev.clientY-rect.top)/rect.height)*100;
+      x=Math.max(0,Math.min(100,x)); y=Math.max(0,Math.min(100,y));
+      pins[idx].x=x; pins[idx].y=y;
+      pinEl.style.left=x+'%'; pinEl.style.top=y+'%';
+    }
+    function up(){ document.removeEventListener('pointermove',move); document.removeEventListener('pointerup',up); }
+    document.addEventListener('pointermove',move);
+    document.addEventListener('pointerup',up);
+  }
+  /* ---- site nav drawer (mobile menu) ---- */
+  const navDrawer = document.getElementById('navDrawer');
+  const navBackdrop = document.getElementById('navBackdrop');
+  function openNavDrawer(){ navDrawer.classList.add('open'); navBackdrop.classList.add('show'); }
+  function closeNavDrawer(){ navDrawer.classList.remove('open'); navBackdrop.classList.remove('show'); }
+  document.getElementById('navOpenBtn').addEventListener('click', openNavDrawer);
+  document.getElementById('navDrawerClose').addEventListener('click', closeNavDrawer);
+  navBackdrop.addEventListener('click', closeNavDrawer);
+  document.querySelectorAll('.nav-item').forEach(a=>a.addEventListener('click', (e)=>{
+    if(document.body.classList.contains('admin-on')){ e.preventDefault(); return; }
+    closeNavDrawer();
+  }));
+
+  function syncMarqueeDupes(img){
+    if(!img.alt) return;
+    document.querySelectorAll('.marquee-logo[alt="'+CSS.escape(img.alt)+'"]').forEach(el=>{ if(el!==img) el.src=img.src; });
+  }
+
+  /* ---- review slider ---- */
+  const reviewTrack = document.getElementById('reviewTrack');
+  const reviewDots = document.querySelectorAll('#reviewDots span');
+  let reviewIndex = 0;
+  function goToReview(i){
+    reviewIndex = i;
+    reviewTrack.style.transform = 'translateX(-'+(i*100)+'%)';
+    reviewDots.forEach((d,j)=>d.classList.toggle('on', j===i));
+  }
+  reviewDots.forEach(d=>d.addEventListener('click',()=>goToReview(parseInt(d.dataset.i))));
+  setInterval(()=>{ goToReview((reviewIndex+1) % reviewDots.length); }, 5000);
+
+  renderPins();
+  buildImageManager();
+
+  document.getElementById('addPinBtn').addEventListener('click',()=>addPin());
+  document.getElementById('addPinBtnDrawer').addEventListener('click',()=>addPin());
+  function addPin(){
+    const label = prompt('Label for this pin (e.g. city or country name):','New Market');
+    if(label===null) return;
+    pins.push({label, x:50, y:50});
+    renderPins();
+  }
+
+  /* ---- toggle admin edit mode (text/image/icon/pin editing overlays) ---- */
+  let adminOn=false;
+  function setAdminMode(on){
+    adminOn=on;
+    document.body.classList.toggle('admin-on',on);
+    document.getElementById('editModeToggle').checked = on;
+
+    textEls.forEach(el=>{ el.contentEditable = on; });
+
+    imgEls.forEach(img=>{
+      let btn = img.parentElement.querySelector(':scope > .img-upload-btn');
+      if(on){
+        if(!btn){
+          if(getComputedStyle(img.parentElement).position==='static') img.parentElement.style.position='relative';
+          btn=document.createElement('button');
+          btn.type='button';
+          btn.className='img-upload-btn'+(img.closest('.range-thumb')?' small':'');
+          btn.innerHTML='<i class="fa-solid fa-camera"></i>';
+          btn.onclick=()=>{
+            fileImgInput.onchange=(e)=>{
+              const file=e.target.files[0]; if(!file) return;
+              const reader=new FileReader();
+              reader.onload=ev=>{ img.src=ev.target.result; syncThumb(img); syncMarqueeDupes(img); };
+              reader.readAsDataURL(file);
+            };
+            fileImgInput.click();
+          };
+          img.parentElement.appendChild(btn);
+        }
+        btn.style.display='flex';
+      } else if(btn){ btn.style.display='none'; }
+    });
+
+    iconEls.forEach((icon,idx)=>{
+      let btn = icon.parentElement.querySelector(':scope > .icon-edit-btn');
+      if(on){
+        if(!btn){
+          if(getComputedStyle(icon.parentElement).position==='static') icon.parentElement.style.position='relative';
+          btn=document.createElement('button');
+          btn.type='button';
+          btn.className='icon-edit-btn';
+          btn.innerHTML='✎';
+          btn.onclick=(e)=>{ e.stopPropagation(); openIconPicker(idx, btn); };
+          icon.parentElement.appendChild(btn);
+        }
+        btn.style.display='flex';
+      } else if(btn){ btn.style.display='none'; }
+    });
+
+    renderPins();
+  }
+
+  let openPicker=null;
+  function closePicker(){ if(openPicker){ openPicker.remove(); openPicker=null; } }
+  function replaceIconElement(idx, newEl){
+    const old = iconEls[idx];
+    old.parentNode.replaceChild(newEl, old);
+    iconEls[idx] = newEl;
+  }
+  function openIconPicker(idx, anchorBtn){
+    closePicker();
+    const panel=document.createElement('div');
+    panel.className='icon-picker';
+
+    const tools=document.createElement('div');
+    tools.className='icon-picker-tools';
+    const colorInput=document.createElement('input');
+    colorInput.type='color'; colorInput.value='#C79A3B'; colorInput.title='Icon colour';
+    colorInput.oninput=()=>{ const el=iconEls[idx]; if(el.tagName==='I') el.style.color=colorInput.value; };
+    const uploadBtn=document.createElement('button');
+    uploadBtn.type='button'; uploadBtn.className='icon-upload-btn';
+    uploadBtn.innerHTML='<i class="fa-solid fa-upload"></i> Custom image';
+    uploadBtn.onclick=(e)=>{
+      e.stopPropagation();
+      fileImgInput.onchange=(ev)=>{
+        const file=ev.target.files[0]; if(!file) return;
+        const reader=new FileReader();
+        reader.onload=(fe)=>{
+          const newImg=document.createElement('img');
+          newImg.src=fe.target.result; newImg.className='custom-icon-img';
+          replaceIconElement(idx,newImg); closePicker();
+        };
+        reader.readAsDataURL(file);
+      };
+      fileImgInput.click();
+    };
+    tools.append(colorInput, uploadBtn);
+    panel.appendChild(tools);
+
+    ICONS.forEach(cls=>{
+      const b=document.createElement('button');
+      b.type='button';
+      b.innerHTML=`<i class="${cls}"></i>`;
+      b.onclick=(e)=>{
+        e.stopPropagation();
+        const newIcon=document.createElement('i');
+        newIcon.className=cls;
+        replaceIconElement(idx,newIcon);
+        closePicker();
+      };
+      panel.appendChild(b);
+    });
+    document.body.appendChild(panel);
+    const r=anchorBtn.getBoundingClientRect();
+    panel.style.top=(window.scrollY+r.bottom+6)+'px';
+    panel.style.left=Math.min(window.scrollX+r.left, window.innerWidth-236)+'px';
+    openPicker=panel;
+    setTimeout(()=>document.addEventListener('click', outsideClick),0);
+  }
+  function outsideClick(e){ if(openPicker && !openPicker.contains(e.target)){ closePicker(); document.removeEventListener('click',outsideClick); } }
+
+  const fileImgInput = document.getElementById('fileImgInput');
+
+  /* ---- drawer open/close + login/logout ---- */
+  const drawer = document.getElementById('adminDrawer');
+  const backdrop = document.getElementById('adminBackdrop');
+  const loginView = document.getElementById('loginView');
+  const panelView = document.getElementById('panelView');
+  let isLoggedIn = false;
+
+  function openDrawer(){
+    drawer.classList.add('open');
+    backdrop.classList.add('show');
+    (isLoggedIn ? panelView : loginView).style.display='block';
+    (isLoggedIn ? loginView : panelView).style.display='none';
+  }
+  function closeDrawer(){
+    drawer.classList.remove('open');
+    backdrop.classList.remove('show');
+    closePicker();
+  }
+
+  document.getElementById('adminBtn').addEventListener('click', openDrawer);
+  document.getElementById('drawerClose').addEventListener('click', closeDrawer);
+  backdrop.addEventListener('click', closeDrawer);
+
+  document.getElementById('loginSubmit').addEventListener('click', doLogin);
+  document.getElementById('loginPass').addEventListener('keydown', e=>{ if(e.key==='Enter') doLogin(); });
+
+  async function doLogin(){
+    const user = document.getElementById('loginUser').value.trim();
+    const pass = document.getElementById('loginPass').value;
+    const hash = await sha256(pass);
+    const err = document.getElementById('loginError');
+    if(user===ADMIN_USER && hash===ADMIN_HASH){
+      err.classList.remove('show');
+      isLoggedIn = true;
+      loginView.style.display='none';
+      panelView.style.display='block';
+      document.getElementById('loginPass').value='';
+      setAdminMode(true);
+    } else {
+      err.classList.add('show');
+    }
+  }
+
+  document.getElementById('btnLogout').addEventListener('click',()=>{
+    isLoggedIn = false;
+    setAdminMode(false);
+    closeDrawer();
+    panelView.style.display='none';
+    loginView.style.display='block';
+  });
+
+  document.getElementById('editModeToggle').addEventListener('change', e=>setAdminMode(e.target.checked));
+
+  /* ---- social links (updates every matching icon/link on the site) ---- */
+  const SOCIAL_MAP = {instagram:'socialInstagram', whatsapp:'socialWhatsapp', facebook:'socialFacebook', linkedin:'socialLinkedin', youtube:'socialYoutube'};
+  function loadSocialInputs(){
+    Object.keys(SOCIAL_MAP).forEach(platform=>{
+      const el = document.querySelector('[data-social="'+platform+'"]');
+      const input = document.getElementById(SOCIAL_MAP[platform]);
+      if(el && input) input.value = el.getAttribute('href') || '';
+    });
+  }
+  Object.keys(SOCIAL_MAP).forEach(platform=>{
+    const input = document.getElementById(SOCIAL_MAP[platform]);
+    input.addEventListener('input', ()=>{
+      document.querySelectorAll('[data-social="'+platform+'"]').forEach(el=>el.setAttribute('href', input.value));
+    });
+  });
+  loadSocialInputs();
+
+  /* ---- theme colours ---- */
+  const colPrimary=document.getElementById('colPrimary'), colSecondary=document.getElementById('colSecondary'),
+        colBg=document.getElementById('colBg'), colText=document.getElementById('colText');
+  function readTheme(){ return {primary:colPrimary.value, secondary:colSecondary.value, bg:colBg.value, text:colText.value}; }
+  [colPrimary,colSecondary,colBg,colText].forEach(inp=>inp.addEventListener('input',()=>{ currentTheme=readTheme(); applyTheme(currentTheme); }));
+  document.getElementById('resetTheme').addEventListener('click',()=>{
+    currentTheme={...DEFAULT_THEME};
+    colPrimary.value=DEFAULT_THEME.primary; colSecondary.value=DEFAULT_THEME.secondary;
+    colBg.value=DEFAULT_THEME.bg; colText.value=DEFAULT_THEME.text;
+    applyTheme(currentTheme);
+  });
+
+  /* ---- save / load site data ---- */
+  document.getElementById('btnSave').addEventListener('click',()=>{
+    const data={
+      texts: textEls.map(el=>el.innerHTML),
+      images: imgEls.map(img=>img.src),
+      icons: iconEls.map(i=>i.className),
+      pins: pins,
+      theme: currentTheme
+    };
+    const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download='bagybliss-site-data.json';
+    a.click();
+  });
+
+  document.getElementById('btnLoad').addEventListener('click',()=>fileLoadInput.click());
+  const fileLoadInput=document.getElementById('fileLoadInput');
+  fileLoadInput.addEventListener('change',(e)=>{
+    const file=e.target.files[0]; if(!file) return;
+    const reader=new FileReader();
+    reader.onload=ev=>{
+      try{
+        const data=JSON.parse(ev.target.result);
+        if(data.texts) data.texts.forEach((html,i)=>{ if(textEls[i]) textEls[i].innerHTML=html; });
+        if(data.images){ data.images.forEach((src,i)=>{ if(imgEls[i]) imgEls[i].src=src; }); buildImageManager(); }
+        if(data.icons) data.icons.forEach((cls,i)=>{ if(iconEls[i]) iconEls[i].className=cls; });
+        if(data.pins){ pins=data.pins; renderPins(); }
+        if(data.theme){
+          currentTheme=data.theme;
+          colPrimary.value=data.theme.primary; colSecondary.value=data.theme.secondary;
+          colBg.value=data.theme.bg; colText.value=data.theme.text;
+          applyTheme(currentTheme);
+        }
+        alert('Site data loaded.');
+      }catch(err){ alert('Could not read that file — is it a BagyBliss site-data JSON export?'); }
+    };
+    reader.readAsText(file);
+    fileLoadInput.value='';
+  });
+</script>
+</body>
+</html>
